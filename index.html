@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Village Helper - AI Chatbot for Community Issues</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="chatbot-wrapper">
+            <!-- Header -->
+            <div class="chatbot-header">
+                <div class="header-content">
+                    <h1>🏘️ Village Helper</h1>
+                    <p>AI Assistant for Community Issues & Solutions</p>
+                </div>
+                <button class="minimize-btn" id="minimizeBtn">−</button>
+            </div>
+
+            <!-- Chat Area -->
+            <div class="chatbot-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <div class="message-content">
+                        <p>👋 Hello! I'm your Village Helper AI Assistant. I'm here to help you with:</p>
+                        <ul>
+                            <li>📚 Education & School Issues</li>
+                            <li>🏥 Health & Medical Concerns</li>
+                            <li>💧 Water & Sanitation</li>
+                            <li>🌾 Agriculture & Farming</li>
+                            <li>⚡ Electricity & Power</li>
+                            <li>🛣️ Roads & Infrastructure</li>
+                            <li>📱 Government Schemes & Benefits</li>
+                            <li>🏘️ Community & Social Issues</li>
+                        </ul>
+                        <p>How can I assist you today?</p>
+                    </div>
+                    <span class="message-time">Just now</span>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="chatbot-input-area">
+                <div class="input-wrapper">
+                    <input 
+                        type="text" 
+                        id="userInput" 
+                        class="chat-input" 
+                        placeholder="Describe your problem or issue..."
+                        autocomplete="off"
+                    >
+                    <button class="send-btn" id="sendBtn">
+                        <span>Send</span>
+                        <span class="send-icon">➤</span>
+                    </button>
+                </div>
+                <div class="input-info">
+                    Press Enter to send • AI-powered responses
+                </div>
+            </div>
+
+            <!-- Settings Toggle -->
+            <div class="settings-toggle">
+                <button class="settings-btn" id="settingsBtn">⚙️ Settings</button>
+            </div>
+        </div>
+
+        <!-- Settings Modal -->
+        <div class="modal" id="settingsModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Settings</h2>
+                    <button class="close-btn" id="closeSettings">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="setting-item">
+                        <label for="apiKey">OpenAI API Key (Optional):</label>
+                        <input 
+                            type="password" 
+                            id="apiKey" 
+                            class="api-input" 
+                            placeholder="sk-..."
+                        >
+                        <small>If no API key, predefined responses will be used</small>
+                    </div>
+                    <div class="setting-item">
+                        <label for="apiModel">Model:</label>
+                        <select id="apiModel" class="api-select">
+                            <option value="gpt-3.5-turbo">GPT-3.5 Turbo (Fast)</option>
+                            <option value="gpt-4">GPT-4 (Accurate)</option>
+                        </select>
+                    </div>
+                    <div class="setting-item">
+                        <label>
+                            <input type="checkbox" id="darkMode"> Dark Mode
+                        </label>
+                    </div>
+                    <button class="save-btn" id="saveSettings">Save Settings</button>
+                    <button class="clear-btn" id="clearChat">Clear Chat History</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
